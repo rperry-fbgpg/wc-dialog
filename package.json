@@ -1,0 +1,20 @@
+{
+  "name": "wc-dialog",
+  "version": "1.0.0",
+  "description": "Accessible Dialog web component built with Lit",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "dist/wc-dialog.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build"
+  },
+  "dependencies": {
+    "lit": "^3.2.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}
